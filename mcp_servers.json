@@ -1,0 +1,70 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/home/deepak-sahu/Personals"
+      ],
+      "env": {
+        "MCP_ROOTS": "/home/deepak-sahu/Personals"
+      },
+      "enabled": true
+    },
+    "tinyfish": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "tinyfish-mcp"
+      ],
+      "env": {
+        "TINYFISH_API_KEY": "$TINYFISH_API_KEY"
+      },
+      "enabled": false
+    },
+    "brave-search": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-brave-search"
+      ],
+      "env": {
+        "BRAVE_API_KEY": "$BRAVE_API_KEY"
+      },
+      "enabled": true
+    },
+    "context7": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp",
+        "--api-key",
+        "$CONTEXT7_API_KEY"
+      ],
+      "env": {
+        "CONTEXT7_API_KEY": "$CONTEXT7_API_KEY"
+      },
+      "enabled": false
+    },
+    "weather": {
+      "command": "uvx",
+      "args": [
+        "mcp-weather-server"
+      ],
+      "env": {},
+      "enabled": false
+    },
+    "terminal": {
+      "command": "node",
+      "args": [
+        "/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/bin/terminal-mcp-server.js"
+      ],
+      "env": {
+        "ALLOWED_COMMANDS": "ls,cat,grep,pwd",
+        "MCP_ROOTS": "/home/deepak-sahu/",
+        "AGENT_ROOT": "/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP"
+      }
+    }
+  }
+}

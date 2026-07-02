@@ -1,0 +1,323 @@
+[2026-05-25T18:14:03.190Z] Loaded security config with 2 allowed paths
+[2026-05-25T18:14:03.192Z] Security module initialized
+[2026-05-25T18:14:03.192Z] Starting MCP Terminal server...
+[2026-05-25T18:14:03.192Z] Current working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-05-25T18:14:03.193Z] Process arguments: ["/usr/bin/node","/home/deepak-sahu/.npm/_npx/3520434043d140a8/node_modules/.bin/terminal-mcp-server"]
+[2026-05-25T18:14:03.227Z] Received request: {"method":"tools/list"}
+[2026-05-25T18:14:44.218Z] Loaded security config with 2 allowed paths
+[2026-05-25T18:14:44.219Z] Security module initialized
+[2026-05-25T18:14:44.220Z] Starting MCP Terminal server...
+[2026-05-25T18:14:44.221Z] Current working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-05-25T18:14:44.221Z] Process arguments: ["/usr/bin/node","/home/deepak-sahu/.npm/_npx/3520434043d140a8/node_modules/.bin/terminal-mcp-server"]
+[2026-05-25T18:14:44.249Z] Received request: {"method":"tools/list"}
+[2026-05-25T18:16:23.988Z] Loaded security config with 2 allowed paths
+[2026-05-25T18:16:23.990Z] Security module initialized
+[2026-05-25T18:16:23.992Z] Starting MCP Terminal server...
+[2026-05-25T18:16:23.993Z] Current working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-05-25T18:16:23.993Z] Process arguments: ["/usr/bin/node","/home/deepak-sahu/.npm/_npx/3520434043d140a8/node_modules/.bin/terminal-mcp-server"]
+[2026-05-25T18:16:24.028Z] Received request: {"method":"tools/list"}
+[2026-05-25T18:17:28.320Z] Loaded security config with 2 allowed paths
+[2026-05-25T18:17:28.323Z] Security module initialized
+[2026-05-25T18:17:28.323Z] Starting MCP Terminal server...
+[2026-05-25T18:17:28.323Z] Current working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-05-25T18:17:28.324Z] Process arguments: ["/usr/bin/node","/home/deepak-sahu/.npm/_npx/3520434043d140a8/node_modules/.bin/terminal-mcp-server"]
+[2026-05-25T18:20:49.329Z] Loaded security config with 2 allowed paths
+[2026-05-25T18:20:49.330Z] Security module initialized
+[2026-05-25T18:20:49.331Z] Starting MCP Terminal server...
+[2026-05-25T18:20:49.331Z] Current working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-05-25T18:20:49.331Z] Process arguments: ["/usr/bin/node","/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/bin/terminal-mcp-server.js"]
+[2026-05-25T18:20:49.349Z] Received request: {"method":"tools/list"}
+[2026-05-25T18:21:44.441Z] Loaded security config with 2 allowed paths
+[2026-05-25T18:21:44.442Z] Security module initialized
+[2026-05-25T18:21:44.443Z] Starting MCP Terminal server...
+[2026-05-25T18:21:44.443Z] Current working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-05-25T18:21:44.443Z] Process arguments: ["/usr/bin/node","/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/bin/terminal-mcp-server.js"]
+[2026-05-25T18:21:44.462Z] Received request: {"method":"tools/list"}
+[2026-05-25T18:23:49.284Z] Received request: {"method":"tools/call","params":{"name":"terminal","arguments":{"command":"pwd","workingDir":""}}}
+[2026-05-25T18:23:49.284Z] Received arguments: {"command":"pwd","workingDir":""}
+[2026-05-25T18:23:49.286Z] Parsed Terminal arguments: {"command":"pwd","workingDir":""}
+[2026-05-25T18:23:49.286Z] TERMINAL: Tool Execute - Input params: {"command":"pwd","workingDir":""}
+[2026-05-25T18:23:49.288Z] TERMINAL: Access denied for directory: 
+[2026-05-25T18:23:49.288Z] Terminal execution result: {"content":[{"type":"text","text":"Access denied: Working directory  is not allowed"}]}
+[2026-05-25T18:23:49.300Z] Received request: {"method":"tools/call","params":{"name":"terminal","arguments":{"command":"ls","workingDir":""}}}
+[2026-05-25T18:23:49.300Z] Received arguments: {"command":"ls","workingDir":""}
+[2026-05-25T18:23:49.301Z] Parsed Terminal arguments: {"command":"ls","workingDir":""}
+[2026-05-25T18:23:49.301Z] TERMINAL: Tool Execute - Input params: {"command":"ls","workingDir":""}
+[2026-05-25T18:23:49.301Z] TERMINAL: Access denied for directory: 
+[2026-05-25T18:23:49.301Z] Terminal execution result: {"content":[{"type":"text","text":"Access denied: Working directory  is not allowed"}]}
+[2026-05-25T18:23:52.138Z] Received request: {"method":"tools/call","params":{"name":"terminal","arguments":{"command":"pwd","workingDir":"/home/deepak-sahu"}}}
+[2026-05-25T18:23:52.138Z] Received arguments: {"command":"pwd","workingDir":"/home/deepak-sahu"}
+[2026-05-25T18:23:52.138Z] Parsed Terminal arguments: {"command":"pwd","workingDir":"/home/deepak-sahu"}
+[2026-05-25T18:23:52.138Z] TERMINAL: Tool Execute - Input params: {"command":"pwd","workingDir":"/home/deepak-sahu"}
+[2026-05-25T18:23:52.138Z] TERMINAL: Access denied for directory: /home/deepak-sahu
+[2026-05-25T18:23:52.138Z] Terminal execution result: {"content":[{"type":"text","text":"Access denied: Working directory /home/deepak-sahu is not allowed"}]}
+[2026-05-25T18:23:53.170Z] Received request: {"method":"tools/call","params":{"name":"terminal","arguments":{"command":"pwd","workingDir":"/home/deepak-sahu/Personals"}}}
+[2026-05-25T18:23:53.171Z] Received arguments: {"command":"pwd","workingDir":"/home/deepak-sahu/Personals"}
+[2026-05-25T18:23:53.171Z] Parsed Terminal arguments: {"command":"pwd","workingDir":"/home/deepak-sahu/Personals"}
+[2026-05-25T18:23:53.171Z] TERMINAL: Tool Execute - Input params: {"command":"pwd","workingDir":"/home/deepak-sahu/Personals"}
+[2026-05-25T18:23:53.171Z] TERMINAL: Access denied for directory: /home/deepak-sahu/Personals
+[2026-05-25T18:23:53.171Z] Terminal execution result: {"content":[{"type":"text","text":"Access denied: Working directory /home/deepak-sahu/Personals is not allowed"}]}
+[2026-05-25T18:26:18.745Z] Received request: {"method":"tools/call","params":{"name":"terminal","arguments":{"command":"ls","workingDir":"/home/deepak-sahu/Personals/Agent_Chatbot"}}}
+[2026-05-25T18:26:18.745Z] Received arguments: {"command":"ls","workingDir":"/home/deepak-sahu/Personals/Agent_Chatbot"}
+[2026-05-25T18:26:18.745Z] Parsed Terminal arguments: {"command":"ls","workingDir":"/home/deepak-sahu/Personals/Agent_Chatbot"}
+[2026-05-25T18:26:18.745Z] TERMINAL: Tool Execute - Input params: {"command":"ls","workingDir":"/home/deepak-sahu/Personals/Agent_Chatbot"}
+[2026-05-25T18:26:18.745Z] TERMINAL: Access denied for directory: /home/deepak-sahu/Personals/Agent_Chatbot
+[2026-05-25T18:26:18.746Z] Terminal execution result: {"content":[{"type":"text","text":"Access denied: Working directory /home/deepak-sahu/Personals/Agent_Chatbot is not allowed"}]}
+[2026-05-25T18:28:44.787Z] Loaded security config with 1 allowed paths
+[2026-05-25T18:28:44.789Z] Security module initialized
+[2026-05-25T18:28:44.789Z] Starting MCP Terminal server...
+[2026-05-25T18:28:44.789Z] Current working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-05-25T18:28:44.790Z] Process arguments: ["/usr/bin/node","/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/bin/terminal-mcp-server.js"]
+[2026-05-25T18:28:44.808Z] Received request: {"method":"tools/list"}
+[2026-05-25T18:29:35.627Z] Received request: {"method":"tools/call","params":{"name":"terminal","arguments":{"command":"ls","workingDir":"/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP"}}}
+[2026-05-25T18:29:35.628Z] Received arguments: {"command":"ls","workingDir":"/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP"}
+[2026-05-25T18:29:35.629Z] Parsed Terminal arguments: {"command":"ls","workingDir":"/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP"}
+[2026-05-25T18:29:35.630Z] TERMINAL: Tool Execute - Input params: {"command":"ls","workingDir":"/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP"}
+[2026-05-25T18:29:35.632Z] TERMINAL: - Starting worker thread
+[2026-05-25T18:29:35.632Z] TERMINAL: - Worker path: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/dist/tools/terminal-worker.js
+[2026-05-25T18:29:35.643Z] TERMINAL: - Sending command to worker
+[2026-05-25T18:29:35.778Z] TERMINAL: [info] Secure terminal worker initialized
+[2026-05-25T18:29:35.778Z] TERMINAL: [info] Using configured timeout: 5000ms
+[2026-05-25T18:29:35.778Z] TERMINAL: [info] Received command: ls
+[2026-05-25T18:29:35.778Z] TERMINAL: [info] Working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-05-25T18:29:35.778Z] TERMINAL: [error] Worker setup error: Cannot access 'process' before initialization
+[2026-05-25T18:29:35.779Z] TERMINAL: - Worker reported error: Cannot access 'process' before initialization
+[2026-05-25T18:29:35.780Z] Terminal execution result: {"content":[{"type":"text","text":"Command execution error: Cannot access 'process' before initialization"}]}
+[2026-05-25T18:29:41.358Z] Received request: {"method":"tools/call","params":{"name":"terminal","arguments":{"command":"ls","workingDir":"/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP"}}}
+[2026-05-25T18:29:41.358Z] Received arguments: {"command":"ls","workingDir":"/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP"}
+[2026-05-25T18:29:41.358Z] Parsed Terminal arguments: {"command":"ls","workingDir":"/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP"}
+[2026-05-25T18:29:41.358Z] TERMINAL: Tool Execute - Input params: {"command":"ls","workingDir":"/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP"}
+[2026-05-25T18:29:41.358Z] TERMINAL: - Starting worker thread
+[2026-05-25T18:29:41.359Z] TERMINAL: - Worker path: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/dist/tools/terminal-worker.js
+[2026-05-25T18:29:41.363Z] TERMINAL: - Sending command to worker
+[2026-05-25T18:29:41.501Z] TERMINAL: [info] Secure terminal worker initialized
+[2026-05-25T18:29:41.502Z] TERMINAL: [info] Using configured timeout: 5000ms
+[2026-05-25T18:29:41.503Z] TERMINAL: [info] Received command: ls
+[2026-05-25T18:29:41.503Z] TERMINAL: [info] Working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-05-25T18:29:41.503Z] TERMINAL: [error] Worker setup error: Cannot access 'process' before initialization
+[2026-05-25T18:29:41.503Z] TERMINAL: - Worker reported error: Cannot access 'process' before initialization
+[2026-05-25T18:29:41.504Z] Terminal execution result: {"content":[{"type":"text","text":"Command execution error: Cannot access 'process' before initialization"}]}
+[2026-05-26T04:04:00.934Z] Loaded security config with 1 allowed paths
+[2026-05-26T04:04:00.943Z] Security module initialized
+[2026-05-26T04:04:00.943Z] Starting MCP Terminal server...
+[2026-05-26T04:04:00.944Z] Current working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-05-26T04:04:00.944Z] Process arguments: ["/usr/bin/node","/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/bin/terminal-mcp-server.js"]
+[2026-05-26T04:04:00.968Z] Received request: {"method":"tools/list"}
+[2026-05-26T04:05:28.157Z] Loaded security config with 1 allowed paths
+[2026-05-26T04:05:28.159Z] Security module initialized
+[2026-05-26T04:05:28.159Z] Starting MCP Terminal server...
+[2026-05-26T04:05:28.160Z] Current working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-05-26T04:05:28.160Z] Process arguments: ["/usr/bin/node","/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/bin/terminal-mcp-server.js"]
+[2026-05-26T04:05:28.180Z] Received request: {"method":"tools/list"}
+[2026-05-26T04:05:54.872Z] Received request: {"method":"tools/call","params":{"name":"terminal","arguments":{"command":"ls -la","workingDir":"."}}}
+[2026-05-26T04:05:54.873Z] Received arguments: {"command":"ls -la","workingDir":"."}
+[2026-05-26T04:05:54.874Z] Parsed Terminal arguments: {"command":"ls -la","workingDir":"."}
+[2026-05-26T04:05:54.875Z] TERMINAL: Tool Execute - Input params: {"command":"ls -la","workingDir":"."}
+[2026-05-26T04:05:54.876Z] TERMINAL: Access denied for directory: .
+[2026-05-26T04:05:54.877Z] Terminal execution result: {"content":[{"type":"text","text":"Access denied: Working directory . is not allowed"}]}
+[2026-05-26T04:12:34.763Z] Received request: {"method":"tools/call","params":{"name":"terminal","arguments":{"command":"ls -la /home/deepak-sahu/Personals/Agent_Chatbot","workingDir":"/home/deepak-sahu/Personals"}}}
+[2026-05-26T04:12:34.763Z] Received arguments: {"command":"ls -la /home/deepak-sahu/Personals/Agent_Chatbot","workingDir":"/home/deepak-sahu/Personals"}
+[2026-05-26T04:12:34.764Z] Parsed Terminal arguments: {"command":"ls -la /home/deepak-sahu/Personals/Agent_Chatbot","workingDir":"/home/deepak-sahu/Personals"}
+[2026-05-26T04:12:34.764Z] TERMINAL: Tool Execute - Input params: {"command":"ls -la /home/deepak-sahu/Personals/Agent_Chatbot","workingDir":"/home/deepak-sahu/Personals"}
+[2026-05-26T04:12:34.766Z] TERMINAL: - Starting worker thread
+[2026-05-26T04:12:34.767Z] TERMINAL: - Worker path: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/dist/tools/terminal-worker.js
+[2026-05-26T04:12:34.776Z] TERMINAL: - Sending command to worker
+[2026-05-26T04:12:34.928Z] TERMINAL: [info] Secure terminal worker initialized
+[2026-05-26T04:12:34.928Z] TERMINAL: [info] Using configured timeout: 5000ms
+[2026-05-26T04:12:34.929Z] TERMINAL: [info] Received command: ls -la /home/deepak-sahu/Personals/Agent_Chatbot
+[2026-05-26T04:12:34.929Z] TERMINAL: [info] Working directory: /home/deepak-sahu/Personals
+[2026-05-26T04:12:34.929Z] TERMINAL: [error] Worker setup error: Cannot access 'process' before initialization
+[2026-05-26T04:12:34.931Z] TERMINAL: - Worker reported error: Cannot access 'process' before initialization
+[2026-05-26T04:12:34.932Z] Terminal execution result: {"content":[{"type":"text","text":"Command execution error: Cannot access 'process' before initialization"}]}
+[2026-05-26T04:14:43.979Z] Received request: {"method":"tools/call","params":{"name":"terminal","arguments":{"command":"ls -la /home/deepak-sahu/Personals/Agent_Chatbot","workingDir":"/home/deepak-sahu/Personals"}}}
+[2026-05-26T04:14:43.979Z] Received arguments: {"command":"ls -la /home/deepak-sahu/Personals/Agent_Chatbot","workingDir":"/home/deepak-sahu/Personals"}
+[2026-05-26T04:14:43.979Z] Parsed Terminal arguments: {"command":"ls -la /home/deepak-sahu/Personals/Agent_Chatbot","workingDir":"/home/deepak-sahu/Personals"}
+[2026-05-26T04:14:43.980Z] TERMINAL: Tool Execute - Input params: {"command":"ls -la /home/deepak-sahu/Personals/Agent_Chatbot","workingDir":"/home/deepak-sahu/Personals"}
+[2026-05-26T04:14:43.980Z] TERMINAL: - Starting worker thread
+[2026-05-26T04:14:43.980Z] TERMINAL: - Worker path: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/dist/tools/terminal-worker.js
+[2026-05-26T04:14:43.981Z] TERMINAL: - Sending command to worker
+[2026-05-26T04:14:44.112Z] TERMINAL: [info] Secure terminal worker initialized
+[2026-05-26T04:14:44.112Z] TERMINAL: [info] Using configured timeout: 5000ms
+[2026-05-26T04:14:44.112Z] TERMINAL: [info] Received command: ls -la /home/deepak-sahu/Personals/Agent_Chatbot
+[2026-05-26T04:14:44.112Z] TERMINAL: [info] Working directory: /home/deepak-sahu/Personals
+[2026-05-26T04:14:44.112Z] TERMINAL: [error] Worker setup error: Cannot access 'process' before initialization
+[2026-05-26T04:14:44.112Z] TERMINAL: - Worker reported error: Cannot access 'process' before initialization
+[2026-05-26T04:14:44.113Z] Terminal execution result: {"content":[{"type":"text","text":"Command execution error: Cannot access 'process' before initialization"}]}
+[2026-05-26T04:17:19.463Z] Loaded security config with 1 allowed paths
+[2026-05-26T04:17:19.465Z] Security module initialized
+[2026-05-26T04:17:19.472Z] Starting MCP Terminal server...
+[2026-05-26T04:17:19.473Z] Current working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-05-26T04:17:19.473Z] Process arguments: ["/usr/bin/node","/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/bin/terminal-mcp-server.js"]
+[2026-05-26T04:17:19.490Z] Received request: {"method":"tools/list"}
+[2026-05-26T04:18:32.323Z] Received request: {"method":"tools/call","params":{"name":"terminal","arguments":{"command":"pwd","workingDir":"."}}}
+[2026-05-26T04:18:32.324Z] Received arguments: {"command":"pwd","workingDir":"."}
+[2026-05-26T04:18:32.326Z] Parsed Terminal arguments: {"command":"pwd","workingDir":"."}
+[2026-05-26T04:18:32.327Z] TERMINAL: Tool Execute - Input params: {"command":"pwd","workingDir":"."}
+[2026-05-26T04:18:32.328Z] TERMINAL: Access denied for directory: .
+[2026-05-26T04:18:32.329Z] Terminal execution result: {"content":[{"type":"text","text":"Access denied: Working directory . is not allowed"}]}
+[2026-05-26T04:24:33.814Z] Loaded security config with 1 allowed paths
+[2026-05-26T04:24:33.816Z] Security module initialized
+[2026-05-26T04:24:33.816Z] Starting MCP Terminal server...
+[2026-05-26T04:24:33.816Z] Current working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-05-26T04:24:33.816Z] Process arguments: ["/usr/bin/node","/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/bin/terminal-mcp-server.js"]
+[2026-05-26T04:24:33.836Z] Received request: {"method":"tools/list"}
+[2026-05-26T04:25:06.175Z] Received request: {"method":"tools/call","params":{"name":"terminal","arguments":{"command":"ls -la","workingDir":"/"}}}
+[2026-05-26T04:25:06.176Z] Received arguments: {"command":"ls -la","workingDir":"/"}
+[2026-05-26T04:25:06.177Z] Parsed Terminal arguments: {"command":"ls -la","workingDir":"/"}
+[2026-05-26T04:25:06.178Z] TERMINAL: Tool Execute - Input params: {"command":"ls -la","workingDir":"/"}
+[2026-05-26T04:25:06.180Z] TERMINAL: Access denied for directory: /
+[2026-05-26T04:25:06.180Z] Terminal execution result: {"content":[{"type":"text","text":"Access denied: Working directory / is not allowed"}]}
+[2026-05-26T04:25:08.771Z] Received request: {"method":"tools/call","params":{"name":"terminal","arguments":{"command":"ls -la","workingDir":"/home/deepak-sahu/Personals"}}}
+[2026-05-26T04:25:08.771Z] Received arguments: {"command":"ls -la","workingDir":"/home/deepak-sahu/Personals"}
+[2026-05-26T04:25:08.773Z] Parsed Terminal arguments: {"command":"ls -la","workingDir":"/home/deepak-sahu/Personals"}
+[2026-05-26T04:25:08.773Z] TERMINAL: Tool Execute - Input params: {"command":"ls -la","workingDir":"/home/deepak-sahu/Personals"}
+[2026-05-26T04:25:08.774Z] TERMINAL: - Starting worker thread
+[2026-05-26T04:25:08.774Z] TERMINAL: - Worker path: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/dist/tools/terminal-worker.js
+[2026-05-26T04:25:08.785Z] TERMINAL: - Sending command to worker
+[2026-05-26T04:25:08.924Z] TERMINAL: [info] Secure terminal worker initialized
+[2026-05-26T04:25:08.924Z] TERMINAL: [info] Using configured timeout: 5000ms
+[2026-05-26T04:25:08.925Z] TERMINAL: [info] Received command: ls -la
+[2026-05-26T04:25:08.925Z] TERMINAL: [info] Working directory: /home/deepak-sahu/Personals
+[2026-05-26T04:25:08.925Z] TERMINAL: [error] Worker setup error: Cannot access 'process' before initialization
+[2026-05-26T04:25:08.927Z] TERMINAL: - Worker reported error: Cannot access 'process' before initialization
+[2026-05-26T04:25:08.928Z] Terminal execution result: {"content":[{"type":"text","text":"Command execution error: Cannot access 'process' before initialization"}]}
+[2026-05-26T04:26:53.207Z] Loaded security config with 1 allowed paths
+[2026-05-26T04:26:53.208Z] Security module initialized
+[2026-05-26T04:26:53.209Z] Starting MCP Terminal server...
+[2026-05-26T04:26:53.209Z] Current working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-05-26T04:26:53.209Z] Process arguments: ["/usr/bin/node","/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/bin/terminal-mcp-server.js"]
+[2026-05-26T04:26:53.223Z] Received request: {"method":"tools/list"}
+[2026-05-26T04:27:07.262Z] Loaded security config with 1 allowed paths
+[2026-05-26T04:27:07.264Z] Security module initialized
+[2026-05-26T04:27:07.264Z] Starting MCP Terminal server...
+[2026-05-26T04:27:07.264Z] Current working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-05-26T04:27:07.264Z] Process arguments: ["/usr/bin/node","/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/bin/terminal-mcp-server.js"]
+[2026-05-26T04:27:07.283Z] Received request: {"method":"tools/list"}
+[2026-05-26T04:27:14.546Z] Received request: {"method":"tools/call","params":{"name":"terminal","arguments":{"command":"ls -la","workingDir":"/"}}}
+[2026-05-26T04:27:14.549Z] Received arguments: {"command":"ls -la","workingDir":"/"}
+[2026-05-26T04:27:14.550Z] Parsed Terminal arguments: {"command":"ls -la","workingDir":"/"}
+[2026-05-26T04:27:14.550Z] TERMINAL: Tool Execute - Input params: {"command":"ls -la","workingDir":"/"}
+[2026-05-26T04:27:14.552Z] TERMINAL: Access denied for directory: /
+[2026-05-26T04:27:14.552Z] Terminal execution result: {"content":[{"type":"text","text":"Access denied: Working directory / is not allowed"}]}
+[2026-05-26T04:27:16.153Z] Received request: {"method":"tools/call","params":{"name":"terminal","arguments":{"command":"ls -la","workingDir":"."}}}
+[2026-05-26T04:27:16.153Z] Received arguments: {"command":"ls -la","workingDir":"."}
+[2026-05-26T04:27:16.153Z] Parsed Terminal arguments: {"command":"ls -la","workingDir":"."}
+[2026-05-26T04:27:16.157Z] TERMINAL: Tool Execute - Input params: {"command":"ls -la","workingDir":"/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP"}
+[2026-05-26T04:27:16.158Z] TERMINAL: - Starting worker thread
+[2026-05-26T04:27:16.162Z] TERMINAL: - Worker path: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/dist/tools/terminal-worker.js
+[2026-05-26T04:27:16.177Z] TERMINAL: - Sending command to worker
+[2026-05-26T04:27:16.401Z] TERMINAL: [info] Secure terminal worker initialized
+[2026-05-26T04:27:16.403Z] TERMINAL: [info] Using configured timeout: 5000ms
+[2026-05-26T04:27:16.403Z] TERMINAL: [info] Received command: ls -la
+[2026-05-26T04:27:16.403Z] TERMINAL: [info] Working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-05-26T04:27:16.403Z] TERMINAL: [error] Worker setup error: Cannot access 'process' before initialization
+[2026-05-26T04:27:16.405Z] TERMINAL: - Worker reported error: Cannot access 'process' before initialization
+[2026-05-26T04:27:16.406Z] Terminal execution result: {"content":[{"type":"text","text":"Command execution error: Cannot access 'process' before initialization"}]}
+[2026-05-26T04:27:18.266Z] Received request: {"method":"tools/call","params":{"name":"terminal","arguments":{"command":"pwd","workingDir":"."}}}
+[2026-05-26T04:27:18.266Z] Received arguments: {"command":"pwd","workingDir":"."}
+[2026-05-26T04:27:18.266Z] Parsed Terminal arguments: {"command":"pwd","workingDir":"."}
+[2026-05-26T04:27:18.274Z] TERMINAL: Tool Execute - Input params: {"command":"pwd","workingDir":"/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP"}
+[2026-05-26T04:27:18.274Z] TERMINAL: - Starting worker thread
+[2026-05-26T04:27:18.275Z] TERMINAL: - Worker path: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/dist/tools/terminal-worker.js
+[2026-05-26T04:27:18.276Z] TERMINAL: - Sending command to worker
+[2026-05-26T04:27:18.412Z] TERMINAL: [info] Secure terminal worker initialized
+[2026-05-26T04:27:18.412Z] TERMINAL: [info] Using configured timeout: 5000ms
+[2026-05-26T04:27:18.413Z] TERMINAL: [info] Received command: pwd
+[2026-05-26T04:27:18.413Z] TERMINAL: [info] Working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-05-26T04:27:18.413Z] TERMINAL: [error] Worker setup error: Cannot access 'process' before initialization
+[2026-05-26T04:27:18.413Z] TERMINAL: - Worker reported error: Cannot access 'process' before initialization
+[2026-05-26T04:27:18.414Z] Terminal execution result: {"content":[{"type":"text","text":"Command execution error: Cannot access 'process' before initialization"}]}
+[2026-05-26T04:28:29.147Z] Loaded security config with 1 allowed paths
+[2026-05-26T04:28:29.149Z] Security module initialized
+[2026-05-26T04:28:29.149Z] Starting MCP Terminal server...
+[2026-05-26T04:28:29.149Z] Current working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-05-26T04:28:29.149Z] Process arguments: ["/usr/bin/node","/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/bin/terminal-mcp-server.js"]
+[2026-05-26T04:28:29.168Z] Received request: {"method":"tools/list"}
+[2026-05-26T04:28:33.410Z] Received request: {"method":"tools/call","params":{"name":"terminal","arguments":{"command":"ls -la","workingDir":"/"}}}
+[2026-05-26T04:28:33.410Z] Received arguments: {"command":"ls -la","workingDir":"/"}
+[2026-05-26T04:28:33.411Z] Parsed Terminal arguments: {"command":"ls -la","workingDir":"/"}
+[2026-05-26T04:28:33.412Z] TERMINAL: Tool Execute - Input params: {"command":"ls -la","workingDir":"/"}
+[2026-05-26T04:28:33.414Z] TERMINAL: Access denied for directory: /
+[2026-05-26T04:28:33.414Z] Terminal execution result: {"content":[{"type":"text","text":"Access denied: Working directory / is not allowed"}]}
+[2026-05-26T04:28:34.302Z] Received request: {"method":"tools/call","params":{"name":"terminal","arguments":{"command":"ls -la","workingDir":"/home"}}}
+[2026-05-26T04:28:34.302Z] Received arguments: {"command":"ls -la","workingDir":"/home"}
+[2026-05-26T04:28:34.310Z] Parsed Terminal arguments: {"command":"ls -la","workingDir":"/home"}
+[2026-05-26T04:28:34.310Z] TERMINAL: Tool Execute - Input params: {"command":"ls -la","workingDir":"/home"}
+[2026-05-26T04:28:34.311Z] TERMINAL: Access denied for directory: /home
+[2026-05-26T04:28:34.311Z] Terminal execution result: {"content":[{"type":"text","text":"Access denied: Working directory /home is not allowed"}]}
+[2026-05-26T04:28:36.804Z] Received request: {"method":"tools/call","params":{"name":"terminal","arguments":{"command":"ls -la","workingDir":"."}}}
+[2026-05-26T04:28:36.804Z] Received arguments: {"command":"ls -la","workingDir":"."}
+[2026-05-26T04:28:36.805Z] Parsed Terminal arguments: {"command":"ls -la","workingDir":"."}
+[2026-05-26T04:28:36.805Z] TERMINAL: Tool Execute - Input params: {"command":"ls -la","workingDir":"/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP"}
+[2026-05-26T04:28:36.806Z] TERMINAL: - Starting worker thread
+[2026-05-26T04:28:36.806Z] TERMINAL: - Worker path: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/dist/tools/terminal-worker.js
+[2026-05-26T04:28:36.817Z] TERMINAL: - Sending command to worker
+[2026-05-26T04:28:36.991Z] TERMINAL: [info] Secure terminal worker initialized
+[2026-05-26T04:28:36.991Z] TERMINAL: [info] Using configured timeout: 5000ms
+[2026-05-26T04:28:36.991Z] TERMINAL: [info] Received command: ls -la
+[2026-05-26T04:28:36.992Z] TERMINAL: [info] Working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-05-26T04:28:36.992Z] TERMINAL: [info] Command process completed with code: 0
+[2026-05-26T04:28:36.993Z] TERMINAL: - Worker completed successfully with code: 0
+[2026-05-26T04:28:36.994Z] Terminal execution result: {"content":[{"type":"text","text":"total 288\ndrwxrwxr-x  9 deepak-sahu deepak-sahu   4096 May 25 23:49 .\ndrwxrwxr-x  9 deepak-sahu deepak-sahu   4096 May 23 18:31 ..\n-rw-rw-r--  1 deepak-sahu deepak-sahu    863 May 21 12:06 .env\ndrwxrwxr-x  6 deepak-sahu deepak-sahu   4096 May 23 16:56 .git\n-rw-rw-r--  1 deepak-sahu deepak-sahu    109 May 20 17:13 .gitignore\n-rw-rw-r--  1 deepak-sahu deepak-sahu      5 May 20 17:13 .python-version\ndrwxrwxr-x  4 deepak-sahu deepak-sahu   4096 May 20 17:14 .venv\n-rw-rw-r--  1 deepak-sahu deepak-sahu   7447 May 22 00:18 README.md\ndrwxrwxr-x  2 deepak-sahu deepak-sahu   4096 May 23 16:56 __pycache__\ndrwxr-xr-x  6 deepak-sahu deepak-sahu   4096 May 21 11:10 chatbot\n-rw-r--r--  1 deepak-sahu deepak-sahu   6656 May 23 17:15 full_session_log.md\ndrwxrwxr-x  2 deepak-sahu deepak-sahu   4096 May 25 23:44 logs\n-rw-rw-r--  1 deepak-sahu deepak-sahu     96 May 21 11:09 main.py\n-rw-r--r--  1 deepak-sahu deepak-sahu   1475 May 26 09:56 mcp_servers.json\n-rw-rw-r--  1 deepak-sahu deepak-sahu   1906 May 23 18:29 models.json\ndrwxrwxr-x 18 deepak-sahu deepak-sahu   4096 May 25 23:49 node_modules\n-rw-r--r--  1 deepak-sahu deepak-sahu   4931 May 20 22:36 ollama_server_setup.md\n-rw-rw-r--  1 deepak-sahu deepak-sahu   6019 May 25 23:49 package-lock.json\n-rw-rw-r--  1 deepak-sahu deepak-sahu     67 May 25 23:49 package.json\ndrwxr-xr-x  2 deepak-sahu deepak-sahu   4096 May 23 15:36 prompts\n-rw-rw-r--  1 deepak-sahu deepak-sahu    404 May 22 10:27 pyproject.toml\n-rw-rw-r--  1 deepak-sahu deepak-sahu   1387 May 25 23:57 terminal-security.json\n-rw-rw-r--  1 deepak-sahu deepak-sahu     61 May 25 23:57 terminal-tool.json\n-rw-rw-r--  1 deepak-sahu deepak-sahu 180470 May 22 10:27 uv.lock\n"}]}
+[2026-05-26T04:53:32.996Z] Loaded security config with 1 allowed paths
+[2026-05-26T04:53:32.997Z] Security module initialized
+[2026-05-26T04:53:32.998Z] Starting MCP Terminal server...
+[2026-05-26T04:53:32.998Z] Current working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-05-26T04:53:32.999Z] Process arguments: ["/usr/bin/node","/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/bin/terminal-mcp-server.js"]
+[2026-05-26T04:53:33.021Z] Received request: {"method":"tools/list"}
+[2026-05-26T04:56:11.812Z] Received request: {"method":"tools/call","params":{"name":"terminal","arguments":{"command":"ls -la","workingDir":"/"}}}
+[2026-05-26T04:56:11.813Z] Received arguments: {"command":"ls -la","workingDir":"/"}
+[2026-05-26T04:56:11.814Z] Parsed Terminal arguments: {"command":"ls -la","workingDir":"/"}
+[2026-05-26T04:56:11.815Z] TERMINAL: Tool Execute - Input params: {"command":"ls -la","workingDir":"/"}
+[2026-05-26T04:56:11.816Z] TERMINAL: Access denied for directory: /
+[2026-05-26T04:56:11.816Z] Terminal execution result: {"content":[{"type":"text","text":"Access denied: Working directory / is not allowed"}]}
+[2026-05-26T04:56:13.515Z] Received request: {"method":"tools/call","params":{"name":"terminal","arguments":{"command":"ls -la","workingDir":"."}}}
+[2026-05-26T04:56:13.515Z] Received arguments: {"command":"ls -la","workingDir":"."}
+[2026-05-26T04:56:13.515Z] Parsed Terminal arguments: {"command":"ls -la","workingDir":"."}
+[2026-05-26T04:56:13.515Z] TERMINAL: Tool Execute - Input params: {"command":"ls -la","workingDir":"/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP"}
+[2026-05-26T04:56:13.516Z] TERMINAL: - Starting worker thread
+[2026-05-26T04:56:13.517Z] TERMINAL: - Worker path: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/dist/tools/terminal-worker.js
+[2026-05-26T04:56:13.527Z] TERMINAL: - Sending command to worker
+[2026-05-26T04:56:13.702Z] TERMINAL: [info] Secure terminal worker initialized
+[2026-05-26T04:56:13.702Z] TERMINAL: [info] Using configured timeout: 5000ms
+[2026-05-26T04:56:13.702Z] TERMINAL: [info] Received command: ls -la
+[2026-05-26T04:56:13.702Z] TERMINAL: [info] Working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-05-26T04:56:13.702Z] TERMINAL: [info] Command process completed with code: 0
+[2026-05-26T04:56:13.704Z] TERMINAL: - Worker completed successfully with code: 0
+[2026-05-26T04:56:13.704Z] Terminal execution result: {"content":[{"type":"text","text":"total 288\ndrwxrwxr-x  9 deepak-sahu deepak-sahu   4096 May 25 23:49 .\ndrwxrwxr-x  9 deepak-sahu deepak-sahu   4096 May 23 18:31 ..\n-rw-rw-r--  1 deepak-sahu deepak-sahu    863 May 21 12:06 .env\ndrwxrwxr-x  6 deepak-sahu deepak-sahu   4096 May 23 16:56 .git\n-rw-rw-r--  1 deepak-sahu deepak-sahu    109 May 20 17:13 .gitignore\n-rw-rw-r--  1 deepak-sahu deepak-sahu      5 May 20 17:13 .python-version\ndrwxrwxr-x  4 deepak-sahu deepak-sahu   4096 May 20 17:14 .venv\n-rw-rw-r--  1 deepak-sahu deepak-sahu   7447 May 22 00:18 README.md\ndrwxrwxr-x  2 deepak-sahu deepak-sahu   4096 May 23 16:56 __pycache__\ndrwxr-xr-x  6 deepak-sahu deepak-sahu   4096 May 21 11:10 chatbot\n-rw-r--r--  1 deepak-sahu deepak-sahu   6656 May 23 17:15 full_session_log.md\ndrwxrwxr-x  2 deepak-sahu deepak-sahu   4096 May 25 23:44 logs\n-rw-rw-r--  1 deepak-sahu deepak-sahu     96 May 21 11:09 main.py\n-rw-r--r--  1 deepak-sahu deepak-sahu   1452 May 26 10:04 mcp_servers.json\n-rw-rw-r--  1 deepak-sahu deepak-sahu   1906 May 23 18:29 models.json\ndrwxrwxr-x 18 deepak-sahu deepak-sahu   4096 May 25 23:49 node_modules\n-rw-r--r--  1 deepak-sahu deepak-sahu   4931 May 20 22:36 ollama_server_setup.md\n-rw-rw-r--  1 deepak-sahu deepak-sahu   6019 May 25 23:49 package-lock.json\n-rw-rw-r--  1 deepak-sahu deepak-sahu     67 May 25 23:49 package.json\ndrwxr-xr-x  2 deepak-sahu deepak-sahu   4096 May 23 15:36 prompts\n-rw-rw-r--  1 deepak-sahu deepak-sahu    404 May 22 10:27 pyproject.toml\n-rw-rw-r--  1 deepak-sahu deepak-sahu   1387 May 25 23:57 terminal-security.json\n-rw-rw-r--  1 deepak-sahu deepak-sahu     61 May 25 23:57 terminal-tool.json\n-rw-rw-r--  1 deepak-sahu deepak-sahu 180470 May 22 10:27 uv.lock\n"}]}
+[2026-07-02T03:10:56.492Z] Loaded security config with 2 allowed paths
+[2026-07-02T03:10:56.493Z] Security module initialized
+[2026-07-02T03:10:56.493Z] Starting MCP Terminal server...
+[2026-07-02T03:10:56.493Z] Current working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-07-02T03:10:56.494Z] Process arguments: ["/usr/bin/node","/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/bin/terminal-mcp-server.js"]
+[2026-07-02T03:10:56.507Z] Received request: {"method":"tools/list"}
+[2026-07-02T03:13:02.689Z] Loaded security config with 2 allowed paths
+[2026-07-02T03:13:02.691Z] Security module initialized
+[2026-07-02T03:13:02.692Z] Starting MCP Terminal server...
+[2026-07-02T03:13:02.692Z] Current working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-07-02T03:13:02.692Z] Process arguments: ["/usr/bin/node","/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/bin/terminal-mcp-server.js"]
+[2026-07-02T03:13:02.712Z] Received request: {"method":"tools/list"}
+[2026-07-02T03:15:01.335Z] Loaded security config with 2 allowed paths
+[2026-07-02T03:15:01.336Z] Security module initialized
+[2026-07-02T03:15:01.336Z] Starting MCP Terminal server...
+[2026-07-02T03:15:01.336Z] Current working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-07-02T03:15:01.336Z] Process arguments: ["/usr/bin/node","/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/bin/terminal-mcp-server.js"]
+[2026-07-02T03:15:01.350Z] Received request: {"method":"tools/list"}
+[2026-07-02T03:18:01.198Z] Loaded security config with 2 allowed paths
+[2026-07-02T03:18:01.199Z] Security module initialized
+[2026-07-02T03:18:01.199Z] Starting MCP Terminal server...
+[2026-07-02T03:18:01.199Z] Current working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-07-02T03:18:01.199Z] Process arguments: ["/usr/bin/node","/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/bin/terminal-mcp-server.js"]
+[2026-07-02T03:18:01.210Z] Received request: {"method":"tools/list"}
+[2026-07-02T03:40:32.813Z] Loaded security config with 2 allowed paths
+[2026-07-02T03:40:32.814Z] Security module initialized
+[2026-07-02T03:40:32.814Z] Starting MCP Terminal server...
+[2026-07-02T03:40:32.814Z] Current working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-07-02T03:40:32.814Z] Process arguments: ["/usr/bin/node","/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/bin/terminal-mcp-server.js"]
+[2026-07-02T03:40:32.826Z] Received request: {"method":"tools/list"}
+[2026-07-02T03:47:26.226Z] Loaded security config with 2 allowed paths
+[2026-07-02T03:47:26.228Z] Security module initialized
+[2026-07-02T03:47:26.228Z] Starting MCP Terminal server...
+[2026-07-02T03:47:26.228Z] Current working directory: /home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP
+[2026-07-02T03:47:26.229Z] Process arguments: ["/usr/bin/node","/home/deepak-sahu/Personals/Agent_Chatbot/Chatbot_MCP/node_modules/terminal-mcp-server/bin/terminal-mcp-server.js"]
+[2026-07-02T03:47:26.247Z] Received request: {"method":"tools/list"}

@@ -1,0 +1,72 @@
+{
+  "models": [
+    {
+      "id": "gemini",
+      "provider": "google",
+      "model_name": "gemini-2.5-flash"
+    },
+    {
+      "id": "chatgpt",
+      "provider": "openai",
+      "model_name": "gpt-4o"
+    },
+    {
+      "id": "llama",
+      "provider": "huggingface",
+      "model_name": "meta-llama/Llama-3.1-8B-Instruct",
+      "supports_tools": false
+    },
+    {
+      "id": "deepseek-r1-local",
+      "provider": "ollama",
+      "model_name": "deepseek-r1:1.5b"
+    },
+    {
+      "id": "granite-local",
+      "provider": "ollama",
+      "model_name": "granite4.1:3b"
+    },
+    {
+      "id": "qwen2.5-local",
+      "provider": "ollama",
+      "model_name": "qwen2.5:0.5b"
+    },
+    {
+      "id": "qwen3-local",
+      "provider": "ollama",
+      "model_name": "qwen3:0.6b"
+    },
+    {
+      "id": "qwen3.5-local",
+      "provider": "ollama",
+      "model_name": "qwen3.5:0.8b"
+    },
+    {
+      "id": "ministral-3:8b-cloud(Speed/DailyChat)__(256k_context_window)__(1rd_ranking_for_longer_chat)",
+      "provider": "ollama",
+      "model_name": "ministral-3:8b-cloud"
+    },
+    {
+      "id": "devstral-small-2:24b-cloud(Architechture/Planning)__256k_context_window(2nd_ranking_for_longer_chat)",
+      "provider": "ollama",
+      "model_name": "devstral-small-2:24b-cloud"
+    },
+    {
+      "id": "gpt-oss:20b-cloud(Complex Agent/Planning)__(128k_context_window)__(3rd_ranking_for_longer_chat)",
+      "provider": "ollama",
+      "model_name": "gpt-oss:20b-cloud"
+    },
+    {
+      "id": "nemotron-3-nano:30b-cloud | cloud | level : 1 | context : 1M | Parameters : 30B",
+      "provider": "ollama",
+      "model_name": "nemotron-3-nano:30b-cloud",
+      "supports_tools": true
+    },
+    {
+      "id": "deepseek-v4-flash | cloud | level : 2 | context : 1M | Parameters : 158B",
+      "provider": "ollama",
+      "model_name": "deepseek-v4-flash:cloud",
+      "supports_tools": true
+    }
+  ]
+}
