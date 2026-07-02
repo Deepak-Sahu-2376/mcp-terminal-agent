@@ -19,3 +19,13 @@ wheels/
 
 # Node modules
 node_modules/
+
+# Shell scripts
+*.sh
+
+# Graphify
+graphify/
+graphify-out/
+
+# Test files
+test.js
