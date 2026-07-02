@@ -1,7 +1,7 @@
 {
   "allowedPaths": [
-    "/home/deepak-sahu/Personals",
-    "/home/deepak-sahu"
+    "/path/to/your/project",
+    "/path/to/your/home"
   ],
   "commandSecurity": {
     "enabled": true,
